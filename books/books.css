@@ -231,12 +231,16 @@ a.button:hover {
 }
 
 .button.secondary {
-    margin-top: 10px;
-    background: #eef0f4;
-    border-color: #eef0f4;
-    color: #7b8492;
-    cursor: not-allowed;
-    font-size: 12px;
+    background-color: #C6A75E;
+    color: #14213D;
+    border: 1px solid #C6A75E;
+    cursor: pointer;
+}
+
+.button.secondary:hover {
+    background-color: #B3944D;
+    border-color: #B3944D;
+    color: #14213D;
 }
 
 /* UPCOMING PUBLICATIONS */
