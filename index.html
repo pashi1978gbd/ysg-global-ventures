@@ -31,7 +31,7 @@
             >
         </a>
 
-        <nav class="main-nav" aria-label="Main navigation">
+        <nav class="main-nav" id="main-navigation" aria-label="Main navigation">
 
             <a href="#home" class="active">Home</a>
             <a href="about/">About</a>
@@ -45,6 +45,15 @@
             <a href="#connect" class="nav-button">Connect</a>
 
         </nav>
+
+        <button class="menu-toggle"
+                aria-label="Open navigation menu"
+                aria-expanded="false"
+                aria-controls="main-navigation">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
 
     </div>
 
@@ -629,7 +638,7 @@
 
         <div class="publications-catalogue-link">
 
-            <a href="books/" class="button primary">
+            <a href="books/" class="button button-primary">
                 Explore the Complete Books Catalogue →
             </a>
 
@@ -906,5 +915,37 @@
 </footer>
 
 
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+
+    const menuToggle = document.querySelector(".menu-toggle");
+    const mainNav = document.querySelector(".main-nav");
+
+    menuToggle.addEventListener("click", function () {
+
+        const isOpen = mainNav.classList.toggle("open");
+
+        menuToggle.setAttribute("aria-expanded", isOpen);
+
+        menuToggle.setAttribute(
+            "aria-label",
+            isOpen ? "Close navigation menu" : "Open navigation menu"
+        );
+
+    });
+
+    mainNav.querySelectorAll("a").forEach(function (link) {
+
+        link.addEventListener("click", function () {
+            mainNav.classList.remove("open");
+            menuToggle.setAttribute("aria-expanded", "false");
+            menuToggle.setAttribute("aria-label", "Open navigation menu");
+        });
+
+    });
+
+});
+</script>
 </body>
 </html>
