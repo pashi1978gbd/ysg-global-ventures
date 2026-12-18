@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex,nofollow">
+  <title>Sales & POS Centre | YS Global Publications</title>
+  <link rel="stylesheet" href="pos.css">
+</head>
+<body>
+  <div class="prototype-banner">DEVELOPMENT PREVIEW · No live payments or database writes</div>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="../"><span class="brand-mark">YS</span><span><b>YS GLOBAL</b><small>PUBLICATIONS</small></span></a>
+      <div class="side-label">WORKSPACE</div>
+      <a class="nav-item active" href="#dashboard">▦ <span>Dashboard</span></a>
+      <a class="nav-item" href="#new-sale">＋ <span>New Sale</span></a>
+      <a class="nav-item" href="#orders">▤ <span>Sales Register</span></a>
+      <a class="nav-item disabled" aria-disabled="true">♙ <span>Customers</span></a>
+      <a class="nav-item disabled" aria-disabled="true">▣ <span>Fulfilment</span></a>
+      <a class="nav-item disabled" aria-disabled="true">▥ <span>Reports</span></a>
+      <div class="sidebar-bottom"><span class="status-dot"></span> Prototype environment</div>
+    </aside>
+    <main class="main">
+      <header class="topbar"><div><div class="eyebrow">YSG GLOBAL VENTURES</div><h1>Sales & POS Centre</h1></div><div class="user-chip"><span class="avatar">YG</span><span><b>Administrator</b><small>Authentication pending</small></span></div></header>
+      <section class="notice"><b>Preview mode</b><span>This interface uses sample figures and catalogue data. Sign-in, Cashfree payments and database operations are not connected.</span></section>
+      <section id="dashboard" class="metrics">
+        <article class="metric"><span>Today's sales</span><strong>₹0</strong><small>Live data not connected</small></article>
+        <article class="metric"><span>Orders today</span><strong>0</strong><small>Live data not connected</small></article>
+        <article class="metric"><span>Awaiting payment</span><strong>0</strong><small>Live data not connected</small></article>
+        <article class="metric"><span>To fulfil</span><strong>0</strong><small>Live data not connected</small></article>
+      </section>
+      <section id="new-sale" class="workspace">
+        <div class="catalog-panel">
+          <div class="section-head"><div><div class="eyebrow">CREATE TRANSACTION</div><h2>New sale</h2></div><span class="tag">Interface preview</span></div>
+          <div class="channel-switch"><button class="channel active" data-channel="EXHIBITION">Exhibition / Walk-in</button><button class="channel" data-channel="REMOTE">Remote order</button></div>
+          <div id="remote-fields" class="remote-fields" hidden>
+            <label>Customer name<input placeholder="Customer full name"></label>
+            <label>Mobile number<input inputmode="tel" placeholder="10-digit mobile number"></label>
+            <label>Email (optional)<input type="email" placeholder="Email address"></label>
+            <label class="full">Delivery address<textarea rows="2" placeholder="Address, city, state and PIN code"></textarea></label>
+          </div>
+          <div class="catalog-title"><h3>Book catalogue</h3><input id="book-search" type="search" placeholder="Search books…"></div>
+          <div id="book-list" class="book-list"></div>
+        </div>
+        <aside class="cart-panel">
+          <div class="section-head"><div><div class="eyebrow">CURRENT TRANSACTION</div><h2>Sale summary</h2></div><span class="cart-count" id="cart-count">0</span></div>
+          <div id="cart-items" class="cart-items"><div class="empty-cart">Your selected books will appear here.</div></div>
+          <div class="total-row"><span>Subtotal</span><b id="subtotal">₹0</b></div>
+          <div class="total-row muted"><span>Shipping</span><span id="shipping">₹0</span></div>
+          <div class="grand-total"><span>Total payable</span><strong id="total">₹0</strong></div>
+          <button class="primary-button" id="payment-preview" disabled>Payment integration pending</button>
+          <p class="cart-footnote">No payment request will be sent in this preview.</p>
+        </aside>
+      </section>
+      <section id="orders" class="orders-preview"><div><div class="eyebrow">TRANSACTION MANAGEMENT</div><h2>Sales register</h2><p>Order search, channel filters and payment/fulfilment status will be connected after the database design and Worker API review.</p></div><span class="tag">Coming in next milestones</span></section>
+      <footer>YS Global Publications · A publishing initiative of YSG Global Ventures</footer>
+    </main>
+  </div>
+  <script src="pos.js"></script>
+</body>
+</html>
